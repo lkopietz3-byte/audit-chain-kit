@@ -1,6 +1,6 @@
 # audit-chain-kit
 
-**[Try it in your browser →](https://lkopietz3-byte.github.io/honesty-kits/#audit-chain-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
+**[Try it in your browser →](https://honestykits.com/#audit-chain-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
 
 A neutral verifier and a published spec for hash-chained audit data that your
 application already writes, in TypeScript, with zero runtime dependencies.
